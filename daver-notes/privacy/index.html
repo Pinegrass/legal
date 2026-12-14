@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy policy · Daver Notes · Pinegrass</title>
+  <meta name="description" content="How the Daver Notes offline planner stores your plan and optional calendar copy, and how to remove them.">
+  <style>
+    /* design/tokens.json v1. Inline styles and mark keep this page portable. */
+    :root {
+      --surface: #faf7f1;
+      --ink: #272319;
+      --ink-muted: #675f51;
+      --line: #e6dfd0;
+      --primary: #2f5c8c;
+      --focus-ring: var(--primary);
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-12: 3rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: #1b1916;
+        --ink: #ece6da;
+        --ink-muted: #b0a58f;
+        --line: #353026;
+        --primary: #94bbe3;
+      }
+    }
+    body {
+      margin: auto;
+      max-width: 40rem;
+      padding: var(--space-4) var(--space-4) var(--space-12);
+      color: var(--ink);
+      background: var(--surface);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+      font-size: 1rem; line-height: 1.5; font-weight: 400;
+      overflow-wrap: anywhere;
+    }
+    header, .brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+    }
+    header {
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding-bottom: var(--space-4);
+      border-bottom: 1px solid var(--line);
+    }
+    svg { flex-shrink: 0; }
+    h1 { font-size: 1.75rem; line-height: 1.2143; font-weight: 600; margin: var(--space-8) 0 var(--space-2); }
+    h2, .brand { font-size: 1.0625rem; line-height: 1.2941; font-weight: 600; }
+    h2 { margin: var(--space-6) 0 var(--space-2); }
+    p, ol { margin: 0; }
+    ol { padding-inline-start: var(--space-6); }
+    li + li { margin-top: var(--space-2); }
+    strong { font-weight: 600; }
+    .byline { color: var(--ink-muted); }
+    a {
+      color: var(--primary);
+      display: inline-block;
+      min-height: var(--space-12);
+      box-sizing: border-box;
+      padding-block: var(--space-3);
+      text-underline-offset: .18em;
+    }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+    @media (forced-colors: active) { a:focus { outline-color: Highlight; } }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: var(--space-8);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 96 96">
+        <rect x="0" y="0" width="96" height="96" rx="24" fill="#2f5c8c"/>
+        <line x1="14" y1="48" x2="82" y2="48" stroke="#faf7f1" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="48" cy="48" r="12" fill="#dda763"/>
+      </svg>
+      Daver Notes
+    </div>
+    <a href="../support/index.html">Planner support</a>
+  </header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="byline">Daver Notes · Pinegrass · <time datetime="2026-12-14">14 December 2026</time></p>
+
+    <h2>Your planner</h2>
+    <p>Daver Notes saves your profile name, appearance, fixed points and tasks in app storage on this device. This edition works offline. Pinegrass does not receive your plan, run analytics or show ads.</p>
+
+    <h2>Shared devices</h2>
+    <p>Anyone using this unlocked device can reopen your profile by entering its name. Signing out closes the profile and keeps the plan. Use your device lock to protect it.</p>
+
+    <h2>Optional calendar access</h2>
+    <p>When you preview events, Daver reads seven days from your device calendar with your permission. iOS may ask for full access to allow reading. Daver never edits your calendar.</p>
+
+    <h2>Your calendar copy</h2>
+    <p>Confirming an import saves event names, times, time zones and identifiers in your profile. Turning off calendar access in device settings stops future reads. To clear the saved copy, open Manage calendar events and choose Remove imported events.</p>
+
+    <h2>Backups and deletion</h2>
+    <p>Daver does not sync or back up your planner. Device backups, including iCloud backups, may include app data depending on your system settings. To erase all local profiles, delete the app and its data. Manage existing backups separately in your device settings.</p>
+  </main>
+  <footer>
+    <h2>Contact Pinegrass</h2>
+    <a href="mailto:dev@pinegrass.in">dev@pinegrass.in</a>
+  </footer>
+</body>
+</html>

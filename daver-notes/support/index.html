@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Planner support · Daver Notes · Pinegrass</title>
+  <meta name="description" content="Plan your day, adjust a schedule, retry a save and manage imported events in Daver Notes for Android and iOS.">
+  <style>
+    /* design/tokens.json v1. Inline styles and mark keep this page portable. */
+    :root {
+      --surface: #faf7f1;
+      --ink: #272319;
+      --ink-muted: #675f51;
+      --line: #e6dfd0;
+      --primary: #2f5c8c;
+      --focus-ring: var(--primary);
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-12: 3rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: #1b1916;
+        --ink: #ece6da;
+        --ink-muted: #b0a58f;
+        --line: #353026;
+        --primary: #94bbe3;
+      }
+    }
+    body {
+      margin: auto;
+      max-width: 40rem;
+      padding: var(--space-4) var(--space-4) var(--space-12);
+      color: var(--ink);
+      background: var(--surface);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+      font-size: 1rem; line-height: 1.5; font-weight: 400;
+      overflow-wrap: anywhere;
+    }
+    header, .brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+    }
+    header {
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding-bottom: var(--space-4);
+      border-bottom: 1px solid var(--line);
+    }
+    svg { flex-shrink: 0; }
+    h1 { font-size: 1.75rem; line-height: 1.2143; font-weight: 600; margin: var(--space-8) 0 var(--space-2); }
+    h2, .brand { font-size: 1.0625rem; line-height: 1.2941; font-weight: 600; }
+    h2 { margin: var(--space-6) 0 var(--space-2); }
+    p, ol { margin: 0; }
+    ol { padding-inline-start: var(--space-6); }
+    li + li { margin-top: var(--space-2); }
+    strong { font-weight: 600; }
+    .byline { color: var(--ink-muted); }
+    a {
+      color: var(--primary);
+      display: inline-block;
+      min-height: var(--space-12);
+      box-sizing: border-box;
+      padding-block: var(--space-3);
+      text-underline-offset: .18em;
+    }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+    @media (forced-colors: active) { a:focus { outline-color: Highlight; } }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: var(--space-8);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 96 96">
+        <rect x="0" y="0" width="96" height="96" rx="24" fill="#2f5c8c"/>
+        <line x1="14" y1="48" x2="82" y2="48" stroke="#faf7f1" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="48" cy="48" r="12" fill="#dda763"/>
+      </svg>
+      Daver Notes
+    </div>
+    <a href="../privacy/index.html">Privacy policy</a>
+  </header>
+  <main>
+    <h1>Planner support</h1>
+    <p class="byline">Daver Notes · Pinegrass · <time datetime="2026-12-14">14 December 2026</time></p>
+
+    <h2>Plan your first day</h2>
+    <ol>
+      <li>Choose a profile name and tap <strong>Continue on this device</strong>. Use the same name to reopen your plan on this phone.</li>
+      <li>Choose <strong>Set fixed points</strong> and add a regular commitment, such as Lunch.</li>
+      <li>Tap <strong>Add tasks</strong> and enter one task per line. Try <em>Walk 15m after Lunch</em>. You can also type <em>Walk</em> and tap <strong>Lunch</strong> with <strong>After</strong> selected. The default duration is 25 minutes.</li>
+      <li>Tap <strong>Add</strong>. When you enter several tasks together, check their times and tap <strong>View timeline</strong>.</li>
+    </ol>
+
+    <h2>A meeting ran late</h2>
+    <p>Tap the fixed point and choose <strong>End 15 min later</strong> for that date. If Daver proposes changes, review the times and tap <strong>Apply changes</strong> or <strong>Cancel</strong>. If time passes while you review, Daver may ask you to check updated times.</p>
+
+    <h2>A task has no time</h2>
+    <p>Look under <strong>Unscheduled</strong>. Tap the task, then choose <strong>Find an open time</strong> or <strong>Move to another day</strong>. A time in your plan does not set a reminder.</p>
+
+    <h2>A save failed</h2>
+    <p>Keep the task entry screen open. Check that your device has free storage, then tap <strong>Add</strong> to retry. Closing the screen discards the unsaved draft.</p>
+
+    <h2>Calendar events are missing or out of date</h2>
+    <p>Open <strong>Import from calendar</strong> or <strong>Manage calendar events</strong>. Tap <strong>Preview events</strong> and allow calendar access if you want to import. Check the next seven days before confirming. Each import replaces the saved copy. Daver never changes your device calendar.</p>
+
+    <h2>My plan looks empty</h2>
+    <p>Check the selected date and the profile name in <strong>Settings</strong>. If you used a different name, sign out and reopen your original profile. Daver keeps plans on the device. Deleting the app and its data removes local profiles.</p>
+  </main>
+  <footer>
+    <h2>Contact Pinegrass</h2>
+    <p>Tell us your phone model, operating system version and what happened. Leave out personal task names and calendar details.</p>
+    <a href="mailto:dev@pinegrass.in">dev@pinegrass.in</a>
+  </footer>
+</body>
+</html>
